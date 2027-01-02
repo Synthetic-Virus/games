@@ -1,4 +1,4 @@
-/* Colors from the game and its icon. No web fonts: a privacy page should not load anything from others. */
+/* Colors from the game. No web fonts: a privacy page should not load anything from others. */
 :root { --deep: #0b0726; --plain: #241b5c; --cream: #f4fbff; --soft: #c3cdf2; --cyan: #22f0ff; --pink: #ff5fdb; }
 * { box-sizing: border-box; }
 body {
